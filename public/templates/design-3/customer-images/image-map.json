@@ -1,0 +1,212 @@
+[
+    {
+        "slot":  "image-01",
+        "file":  "image-01.png",
+        "replace_with_same_filename":  "image-01.png",
+        "template_url":  "/templates/design-3/customer-images/image-01.png",
+        "original_url":  "/templates/design-3/customer-images/image-01.png"
+    },
+    {
+        "slot":  "image-02",
+        "file":  "image-02.jpg",
+        "replace_with_same_filename":  "image-02.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-02.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-02.jpg"
+    },
+    {
+        "slot":  "image-03",
+        "file":  "image-03.png",
+        "replace_with_same_filename":  "image-03.png",
+        "template_url":  "/templates/design-3/customer-images/image-03.png",
+        "original_url":  "/templates/design-3/customer-images/image-03.png"
+    },
+    {
+        "slot":  "image-04",
+        "file":  "image-04.jpg",
+        "replace_with_same_filename":  "image-04.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-04.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-04.jpg"
+    },
+    {
+        "slot":  "image-05",
+        "file":  "image-05.jpg",
+        "replace_with_same_filename":  "image-05.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-05.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-05.jpg"
+    },
+    {
+        "slot":  "image-06",
+        "file":  "image-06.jpg",
+        "replace_with_same_filename":  "image-06.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-06.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-06.jpg"
+    },
+    {
+        "slot":  "image-07",
+        "file":  "image-07.jpg",
+        "replace_with_same_filename":  "image-07.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-07.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-07.jpg"
+    },
+    {
+        "slot":  "image-08",
+        "file":  "image-08.jpg",
+        "replace_with_same_filename":  "image-08.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-08.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-08.jpg"
+    },
+    {
+        "slot":  "image-09",
+        "file":  "image-09.png",
+        "replace_with_same_filename":  "image-09.png",
+        "template_url":  "/templates/design-3/customer-images/image-09.png",
+        "original_url":  "/templates/design-3/customer-images/image-09.png"
+    },
+    {
+        "slot":  "image-10",
+        "file":  "image-10.jpg",
+        "replace_with_same_filename":  "image-10.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-10.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-10.jpg"
+    },
+    {
+        "slot":  "image-11",
+        "file":  "image-11.jpg",
+        "replace_with_same_filename":  "image-11.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-11.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-11.jpg"
+    },
+    {
+        "slot":  "image-12",
+        "file":  "image-12.png",
+        "replace_with_same_filename":  "image-12.png",
+        "template_url":  "/templates/design-3/customer-images/image-12.png",
+        "original_url":  "/templates/design-3/customer-images/image-12.png"
+    },
+    {
+        "slot":  "image-13",
+        "file":  "image-13.jpg",
+        "replace_with_same_filename":  "image-13.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-13.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-13.jpg"
+    },
+    {
+        "slot":  "image-14",
+        "file":  "image-14.png",
+        "replace_with_same_filename":  "image-14.png",
+        "template_url":  "/templates/design-3/customer-images/image-14.png",
+        "original_url":  "/templates/design-3/customer-images/image-14.png"
+    },
+    {
+        "slot":  "image-15",
+        "file":  "image-15.png",
+        "replace_with_same_filename":  "image-15.png",
+        "template_url":  "/templates/design-3/customer-images/image-15.png",
+        "original_url":  "/templates/design-3/customer-images/image-15.png"
+    },
+    {
+        "slot":  "image-16",
+        "file":  "image-16.jpg",
+        "replace_with_same_filename":  "image-16.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-16.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-16.jpg"
+    },
+    {
+        "slot":  "image-17",
+        "file":  "image-17.png",
+        "replace_with_same_filename":  "image-17.png",
+        "template_url":  "/templates/design-3/customer-images/image-17.png",
+        "original_url":  "/templates/design-3/customer-images/image-17.png"
+    },
+    {
+        "slot":  "image-18",
+        "file":  "image-18.jpg",
+        "replace_with_same_filename":  "image-18.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-18.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-18.jpg"
+    },
+    {
+        "slot":  "image-19",
+        "file":  "image-19.jpg",
+        "replace_with_same_filename":  "image-19.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-19.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-19.jpg"
+    },
+    {
+        "slot":  "image-20",
+        "file":  "image-20.png",
+        "replace_with_same_filename":  "image-20.png",
+        "template_url":  "/templates/design-3/customer-images/image-20.png",
+        "original_url":  "/templates/design-3/customer-images/image-20.png"
+    },
+    {
+        "slot":  "image-21",
+        "file":  "image-21.jpg",
+        "replace_with_same_filename":  "image-21.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-21.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-21.jpg"
+    },
+    {
+        "slot":  "image-22",
+        "file":  "image-22.jpg",
+        "replace_with_same_filename":  "image-22.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-22.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-22.jpg"
+    },
+    {
+        "slot":  "image-23",
+        "file":  "image-23.jpg",
+        "replace_with_same_filename":  "image-23.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-23.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-23.jpg"
+    },
+    {
+        "slot":  "image-24",
+        "file":  "image-24.png",
+        "replace_with_same_filename":  "image-24.png",
+        "template_url":  "/templates/design-3/customer-images/image-24.png",
+        "original_url":  "/templates/design-3/customer-images/image-24.png"
+    },
+    {
+        "slot":  "image-25",
+        "file":  "image-25.png",
+        "replace_with_same_filename":  "image-25.png",
+        "template_url":  "/templates/design-3/customer-images/image-25.png",
+        "original_url":  "/templates/design-3/customer-images/image-25.png"
+    },
+    {
+        "slot":  "image-26",
+        "file":  "image-26.jpg",
+        "replace_with_same_filename":  "image-26.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-26.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-26.jpg"
+    },
+    {
+        "slot":  "image-27",
+        "file":  "image-27.jpg",
+        "replace_with_same_filename":  "image-27.jpg",
+        "template_url":  "/templates/design-3/customer-images/image-27.jpg",
+        "original_url":  "/templates/design-3/customer-images/image-27.jpg"
+    },
+    {
+        "slot":  "image-28",
+        "file":  "image-28.png",
+        "replace_with_same_filename":  "image-28.png",
+        "template_url":  "/templates/design-3/customer-images/image-28.png",
+        "original_url":  "/templates/design-3/customer-images/image-28.png"
+    },
+    {
+        "slot":  "image-29",
+        "file":  "image-29.png",
+        "replace_with_same_filename":  "image-29.png",
+        "template_url":  "/templates/design-3/customer-images/image-29.png",
+        "original_url":  "/templates/design-3/customer-images/image-29.png"
+    },
+    {
+        "slot":  "image-30",
+        "file":  "image-30.webp",
+        "replace_with_same_filename":  "image-30.webp",
+        "template_url":  "/templates/design-3/customer-images/image-30.webp",
+        "original_url":  "/templates/design-3/customer-images/image-30.webp"
+    }
+]

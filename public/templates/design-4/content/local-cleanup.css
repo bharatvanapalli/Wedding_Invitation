@@ -1,0 +1,17 @@
+#__framer-badge-container,
+.__framer-badge,
+[data-framer-name*="Watermark"],
+[data-framer-name*="watermark"],
+[data-framer-name="Brand Logo"],
+[data-framer-name="Brand Name"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Let the exported Framer stack end exactly after the final artwork on every breakpoint. */
+.framer-VJH6I.framer-72rtr7,
+.framer-VJH6I .framer-ji2yub {
+  height: auto !important;
+  min-height: 0 !important;
+}

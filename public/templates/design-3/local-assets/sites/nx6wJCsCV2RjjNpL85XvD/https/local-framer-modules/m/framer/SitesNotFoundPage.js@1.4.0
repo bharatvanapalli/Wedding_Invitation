@@ -1,0 +1,8 @@
+/*
+ * NotFoundPage (framer/SitesNotFoundPage@1.4.0)
+ *
+ * Learn More: https://www.framer.com/asset-urls
+ */
+
+export * from "/templates/design-3/local-assets/sites/nx6wJCsCV2RjjNpL85XvD/https/local-framer-cdn/modules/7cPhjQw0EGNBHRZlzbhH/4hSO1fMoujYmMhk8FjXZ/NotFoundPage.js"
+export { default } from "/templates/design-3/local-assets/sites/nx6wJCsCV2RjjNpL85XvD/https/local-framer-cdn/modules/7cPhjQw0EGNBHRZlzbhH/4hSO1fMoujYmMhk8FjXZ/NotFoundPage.js"
