@@ -993,6 +993,151 @@
       opacity: 0 !important;
     }
   </style>
+
+  <style id="ce-scroll-indicator-style">
+    .ce-scroll-indicator {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 1.5rem auto 0.5rem;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: opacity 0.4s ease, transform 0.3s ease;
+      z-index: 10;
+      position: relative;
+    }
+    .ce-scroll-indicator:hover {
+      transform: translateY(3px);
+    }
+    .ce-scroll-indicator__text {
+      font-family: var(--ce-font-serif, "Cormorant Garamond", serif);
+      font-size: 0.82rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #9c3b4f;
+      font-weight: 600;
+      margin-bottom: 8px;
+      opacity: 0.88;
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+      animation: ceTextGlow 2.5s ease-in-out infinite;
+    }
+    .ce-scroll-indicator__mouse {
+      width: 22px;
+      height: 36px;
+      border: 2px solid #c4687a;
+      border-radius: 14px;
+      position: relative;
+      background: rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(4px);
+      box-shadow: 0 4px 14px rgba(196, 104, 122, 0.22);
+      display: flex;
+      justify-content: center;
+      padding-top: 5px;
+    }
+    .ce-scroll-indicator__wheel {
+      width: 4px;
+      height: 7px;
+      background: #c4687a;
+      border-radius: 3px;
+      animation: ceWheelScroll 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+    }
+    .ce-scroll-indicator__arrows {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 5px;
+      color: #c4687a;
+      animation: ceArrowBounce 1.8s ease-in-out infinite;
+    }
+    .ce-scroll-indicator__arrows svg {
+      stroke: #c4687a;
+      display: block;
+    }
+
+    @keyframes ceWheelScroll {
+      0% {
+        opacity: 0;
+        transform: translateY(0);
+      }
+      25% {
+        opacity: 1;
+      }
+      65% {
+        opacity: 1;
+        transform: translateY(12px);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+    }
+
+    @keyframes ceArrowBounce {
+      0%, 100% {
+        transform: translateY(0);
+        opacity: 0.6;
+      }
+      50% {
+        transform: translateY(5px);
+        opacity: 1;
+      }
+    }
+
+    @keyframes ceTextGlow {
+      0%, 100% {
+        opacity: 0.75;
+      }
+      50% {
+        opacity: 1;
+      }
+    }
+  </style>
+
+  
+  <style id="ce-hero-scroll-hint-style">
+    .ce-hero-scroll-symbol {
+      position: absolute;
+      bottom: 85px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 35;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+      animation: ceBlinkScroll 1.6s ease-in-out infinite;
+      filter: drop-shadow(0 2px 5px rgba(255, 255, 255, 0.9)) drop-shadow(0 2px 8px rgba(163, 77, 94, 0.45));
+    }
+    .ce-hero-scroll-symbol svg {
+      display: block;
+      color: #9c3b4f;
+      stroke: #9c3b4f;
+    }
+    .ce-hero-scroll-symbol .ce-chevron-second {
+      margin-top: -13px;
+      color: #c4687a;
+      stroke: #c4687a;
+      opacity: 0.85;
+    }
+
+    @keyframes ceBlinkScroll {
+      0%, 100% {
+        opacity: 0.35;
+        transform: translateX(-50%) translateY(0);
+      }
+      50% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(7px);
+      }
+    }
+  </style>
+
 </head>
 
 <body class="__variable_163831 __variable_73b8cd __variable_2392b8">
@@ -2015,9 +2160,36 @@
   </button>
 </div>
 
+<!-- Animated Scroll Down Indicator -->
+<div class="ce-scroll-indicator" onclick="var ev = document.getElementById('details') || document.querySelector('.ce-details') || document.querySelector('.ce-blessed'); if (ev) ev.scrollIntoView({behavior: 'smooth'}); else window.scrollBy({top: 650, behavior: 'smooth'});" role="button" aria-label="Scroll down to details">
+  <span class="ce-scroll-indicator__text">Scroll to explore</span>
+  <div class="ce-scroll-indicator__mouse">
+    <div class="ce-scroll-indicator__wheel"></div>
+  </div>
+  <div class="ce-scroll-indicator__arrows">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </div>
+</div>
+
+
 
 
 </div>
+
+  
+  <!-- Sleek Blinking Scroll Down Symbol (Positioned Above Music Pill) -->
+  <div class="ce-hero-scroll-symbol" id="ceHeroScrollHint" onclick="window.scrollBy({top: window.innerHeight * 0.85, behavior: 'smooth'});" role="button" aria-label="Scroll down">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="7 9 12 14 17 9"></polyline>
+    </svg>
+    <svg class="ce-chevron-second" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="7 9 12 14 17 9"></polyline>
+    </svg>
+  </div>
+
+
 </section>
     <style>
         .ce-blessed {
@@ -4934,6 +5106,44 @@
     initLiveCountdown();
   }
 </script>
+
+  <script>
+    (function() {
+      function handleScrollHint() {
+        var hint = document.getElementById('ceHeroScrollHint');
+        if (!hint) return;
+        if (window.scrollY > 60) {
+          hint.style.opacity = '0';
+          hint.style.pointerEvents = 'none';
+        } else {
+          hint.style.opacity = '1';
+          hint.style.pointerEvents = 'auto';
+        }
+      }
+      window.addEventListener('scroll', handleScrollHint, { passive: true });
+      window.addEventListener('load', handleScrollHint);
+    })();
+  </script>
+
+  <script id="ce-scroll-symbol-script">
+    (function() {
+      function checkScrollSymbol() {
+        var hint = document.getElementById('ceHeroScrollHint');
+        if (!hint) return;
+        if (window.scrollY > 20) {
+          hint.style.opacity = '0';
+          hint.style.pointerEvents = 'none';
+          hint.style.visibility = 'hidden';
+        } else {
+          hint.style.opacity = '1';
+          hint.style.pointerEvents = 'auto';
+          hint.style.visibility = 'visible';
+        }
+      }
+      window.addEventListener('scroll', checkScrollSymbol, { passive: true });
+      window.addEventListener('load', checkScrollSymbol);
+    })();
+  </script>
 </body>
 
 </html>
