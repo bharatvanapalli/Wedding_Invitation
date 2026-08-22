@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: 'Vijay & Saranya Wedding',
     images: [
       {
-        url: '/og-image.png',
+        url: '/og-image.jpg',
         width: 1200,
         height: 630,
         alt: 'Vijay & Saranya Wedding Invitation',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Vijay & Saranya — Wedding Invitation',
     description: 'Together with our families, Vijay & Saranya joyfully request the honour of your presence and blessings at their Holy Marriage on August 27, 2026.',
-    images: ['/og-image.png'],
+    images: ['/og-image.jpg'],
   },
 };
 

@@ -28,14 +28,14 @@ export async function GET(request: Request, context: RouteContext) {
     }
   }
 
-  // Ensure WhatsApp/Twitter scrapers receive absolute HTTPS URL for og:image
+  // Ensure WhatsApp/Twitter scrapers receive absolute HTTPS URL for og:image.jpg
   try {
     const url = new URL(request.url);
     const origin = url.origin;
-    const ogImageAbsolute = `${origin}/og-image.png`;
+    const ogImageAbsolute = `${origin}/og-image.jpg`;
     const ogUrlAbsolute = `${origin}/templates/${slug}`;
     
-    html = html.replace(/content="\/og-image\.png"/g, `content="${ogImageAbsolute}"`);
+    html = html.replace(/content="\/og-image\.jpg"/g, `content="${ogImageAbsolute}"`);
     html = html.replace(/<meta property="og:url"[^>]*>/gi, '');
     html = html.replace('</head>', `  <meta property="og:url" content="${ogUrlAbsolute}" />\n  </head>`);
   } catch (e) {
