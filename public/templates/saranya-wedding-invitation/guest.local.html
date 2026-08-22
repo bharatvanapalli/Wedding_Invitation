@@ -1138,6 +1138,40 @@
     }
   </style>
 
+
+  <style id="ce-event-card-img-fix">
+    .ce-event-card__image-wrap {
+      height: 240px !important;
+      position: relative !important;
+      overflow: hidden !important;
+      background: #ffffff !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .ce-event-card__image {
+      width: 100% !important;
+      height: 118% !important;
+      min-height: 118% !important;
+      object-fit: cover !important;
+      object-position: center 30% !important;
+      display: block !important;
+      position: relative !important;
+      top: -8% !important;
+      transform: none !important;
+    }
+    .ce-event-card__image-overlay {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      background: linear-gradient(180deg, transparent 40%, rgba(26, 16, 21, 0.65) 100%) !important;
+      pointer-events: none !important;
+    }
+    .ce-event-card__body {
+      margin-top: 0 !important;
+      background: #ffffff !important;
+    }
+  </style>
 </head>
 
 <body class="__variable_163831 __variable_73b8cd __variable_2392b8">
@@ -4683,16 +4717,8 @@
 
       var img = card.querySelector('.ce-event-card__image');
       if (img) {
-        gsap.to(img, {
-          y: -18,
-          ease: "none",
-          scrollTrigger: {
-            trigger: card,
-            start: "top bottom",
-            end: "bottom top",
-            scrub: 1.8
-          }
-        });
+        // Parallax removed to prevent bottom strip gap
+        gsap.set(img, { y: 0 });
       }
     });
 
