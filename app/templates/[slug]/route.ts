@@ -9,7 +9,7 @@ type RouteContext = {
   }>;
 };
 
-export async function GET(_request: Request, context: RouteContext) {
+export async function GET(request: Request, context: RouteContext) {
   const { slug } = await context.params;
 
   if (!/^[a-z0-9_-]+$/i.test(slug)) {
@@ -26,6 +26,20 @@ export async function GET(_request: Request, context: RouteContext) {
     } catch {
       return new Response("Template not found", { status: 404 });
     }
+  }
+
+  // Ensure WhatsApp/Twitter scrapers receive absolute HTTPS URL for og:image
+  try {
+    const url = new URL(request.url);
+    const origin = url.origin;
+    const ogImageAbsolute = `${origin}/og-image.png`;
+    const ogUrlAbsolute = `${origin}/templates/${slug}`;
+    
+    html = html.replace(/content="\/og-image\.png"/g, `content="${ogImageAbsolute}"`);
+    html = html.replace(/<meta property="og:url"[^>]*>/gi, '');
+    html = html.replace('</head>', `  <meta property="og:url" content="${ogUrlAbsolute}" />\n  </head>`);
+  } catch (e) {
+    // fallback if URL parsing fails
   }
 
   return new Response(html, {
